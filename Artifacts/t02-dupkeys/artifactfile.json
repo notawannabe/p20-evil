@@ -1,0 +1,1 @@
+{"$schema":"https://raw.githubusercontent.com/Azure/azure-devtestlab/master/schemas/2016-11-28/dtlArtifacts.json","title":"t02-dupkeys","description":"d","targetOsType":"Linux","parameters":{"a":{"type":"string","defaultValue":"one"},"a":{"type":"string","defaultValue":"two"}},"runCommand":{"commandToExecute":"echo ok"}}
